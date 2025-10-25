@@ -1,0 +1,1 @@
+# Firestore native mode setup

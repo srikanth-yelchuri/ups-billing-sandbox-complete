@@ -1,0 +1,1 @@
+CREATE TABLE billing_records(id SERIAL PRIMARY KEY, data JSONB);
